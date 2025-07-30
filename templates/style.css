@@ -1,0 +1,13 @@
+div ,p {
+    color: gold;
+}
+
+body {
+  background-image: url("animaux.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: Arial, sans-serif;
+  
+}
+
