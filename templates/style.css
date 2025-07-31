@@ -1,0 +1,21 @@
+div ,p {
+    color: black;
+}
+
+body {
+  background-image: url("animaux.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: Arial, sans-serif;
+  
+}
+.error {
+  color: red;
+  font-size: 0.9rem;
+}
+.ok{
+  color: green;
+  font-weight: bold;
+}
+

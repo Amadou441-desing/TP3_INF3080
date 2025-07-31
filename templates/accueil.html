@@ -1,0 +1,15 @@
+<h1>Bienvenue au centre d’adoption</h1>
+
+<h2>Animaux à adopter</h2>
+<ul>
+  {% for a in animaux %}
+    <li>
+      <a href="{{ url_for('animal', animal_id=a.id) }}">{{ a.nom }}</a> - {{ a.espece }}
+    </li>
+  {% endfor %}
+</ul>
+
+<form action="{{ url_for('recherche') }}" method="get">
+  <input type="text" name="q" placeholder="Rechercher un animal...">
+  <button type="submit">Rechercher</button>
+</form>
